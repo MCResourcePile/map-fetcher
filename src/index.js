@@ -452,7 +452,7 @@ const parseMap = async (target, source, variant = "default", variant_info) => {
       map["teams"].push({
         name: team._,
         color: toSlug(team.$.color),
-        size: team.$.max
+        size: parseInt(team.$.max)
       });
       map["player_capacity"] += parseInt(team.$.max);
     };
